@@ -1,0 +1,17 @@
+**Welcome to JuliusFramework**
+
+Julius is a MVC PHP Framework designed for people who develop whit this language. Its goal is speed up the working time, using new libraries, new helpers and other.
+
+
+----
+
+**Why should i use Julius?**
+
+# MVC Architecture
+# Admin dashboard for manage framework
+# Plugin for framework
+# Most helpers (DataBinding with Table, DataValidator on Property, FormHelper, DataBinding on Property, Internal handler etc...)
+# Most libraries (Calendar, Benchmark etc...)
+
+
+
